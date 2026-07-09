@@ -13,8 +13,8 @@ Project 2 — Responsive Web Layout
 🌐 Live Preview
 Open index.html directly in any browser — no server setup needed.
 
-✅ Project 2 Implementation Checklist
-Requirement and Implementation
+✅ Project 2 Implementation
+Checklist Requirement and Implementation
 ✅ Viewport Meta Tag
 <meta name="viewport" content="width=device-width, initial-scale=1"> in <head>
 ✅ Mobile-First Base CSS
