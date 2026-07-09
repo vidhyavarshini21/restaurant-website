@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saffron & Smoke | Fine Indian Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / RESPONSIVE NAV ========== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="logo">
+        🔥 Saffron<span>&Smoke</span>
+      </a>
+
+      <!-- Hamburger — Popover API, no JS needed -->
+      <button class="nav-toggle" popovertarget="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Desktop nav (always visible ≥768px) -->
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Reserve</a>
+      </nav>
+    </div>
+
+    <!-- Mobile nav popover -->
+    <nav id="mobile-nav" popover class="mobile-nav" aria-label="Mobile menu">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Reserve a Table</a>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <p class="eyebrow">Est. 2019 · Lucknow, India</p>
+      <h1>Where smoke meets<br><em>saffron.</em></h1>
+      <p class="hero-sub">Awadhi dum cooking reimagined for the modern table. Every dish carries a story older than the city itself.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-gold">View Menu</a>
+        <a href="#contact" class="btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">↓</div>
+  </section>
+
+  <!-- ========== QUICK INFO BAR ========== -->
+  <div class="info-bar">
+    <div class="container info-bar-inner">
+      <div class="info-item">🕐 <span>12 PM – 11 PM Daily</span></div>
+      <div class="info-item">📍 <span>Civil Lines, Lucknow</span></div>
+      <div class="info-item">📞 <span>+91 98765 43210</span></div>
+    </div>
+  </div>
+
+  <!-- ========== MENU SECTION (CSS GRID) ========== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-label">Our Menu</div>
+      <h2>Signature Dishes</h2>
+      <p class="section-sub">Slow-cooked, hand-spiced, and served fresh every evening.</p>
+
+      <div class="menu-tabs" role="tablist">
+        <button class="tab active" data-tab="starters" role="tab">Starters</button>
+        <button class="tab" data-tab="mains" role="tab">Mains</button>
+        <button class="tab" data-tab="desserts" role="tab">Desserts</button>
+      </div>
+
+      <!-- Starters -->
+      <div class="menu-grid" id="starters">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#c8956c">🍢</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Galouti Kebab</h3>
+              <span class="price">₹320</span>
+            </div>
+            <p>Melt-in-mouth minced lamb patties, 100+ spices, saffron ghee finish.</p>
+            <span class="tag">Chef's Pick</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#8b5e3c">🥗</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Kakori Seekh</h3>
+              <span class="price">₹280</span>
+            </div>
+            <p>Charcoal-grilled skewers with raw papaya tenderiser and black cardamom.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#d4a853">🥘</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Dahi Ke Kebab</h3>
+              <span class="price">₹220</span>
+            </div>
+            <p>Hung curd medallions with cashew & raisin filling. Vegetarian classic.</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#b5451b">🍲</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Shami Kebab</h3>
+              <span class="price">₹260</span>
+            </div>
+            <p>Slow-cooked chana dal and mutton patties, pan-fried to a golden crust.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mains (hidden by default, shown via JS tab click) -->
+      <div class="menu-grid hidden" id="mains">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#7b3f00">🍛</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Dum Biryani</h3>
+              <span class="price">₹580</span>
+            </div>
+            <p>Aged basmati, slow-dum cooked with saffron milk and caramelised onions.</p>
+            <span class="tag">Bestseller</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#a0522d">🥩</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Nihari</h3>
+              <span class="price">₹520</span>
+            </div>
+            <p>Overnight slow-cooked lamb shank in a deeply spiced bone broth.</p>
+            <span class="tag">Chef's Pick</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#2e7d32">🫘</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Dal Makhani</h3>
+              <span class="price">₹340</span>
+            </div>
+            <p>Black lentils simmered 12 hours, finished with cream and smoked butter.</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#e65100">🍗</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Murgh Musallam</h3>
+              <span class="price">₹620</span>
+            </div>
+            <p>Whole chicken stuffed, marinated and slow-roasted in a royal gravy.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-grid hidden" id="desserts">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#f5d87a">🍮</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Shahi Tukda</h3>
+              <span class="price">₹180</span>
+            </div>
+            <p>Fried bread soaked in saffron milk, topped with thickened rabri cream.</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#c9a96e">🍧</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Kulfi Falooda</h3>
+              <span class="price">₹160</span>
+            </div>
+            <p>Rose-flavoured ice cream with glass noodles and basil seeds.</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background:#795548">☕</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Sewaiyan Kheer</h3>
+              <span class="price">₹140</span>
+            </div>
+            <p>Thin vermicelli cooked in full-fat milk, cardamom and pistachio dust.</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT (Flexbox 2-col) ========== -->
+  <section class="about-section" id="about">
+    <div class="container about-flex">
+      <div class="about-visual" aria-hidden="true">
+        <div class="about-img-block">
+          <div class="img-big">🍽️</div>
+          <div class="img-badge">30+ Years<br>of Legacy</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label">Our Story</div>
+        <h2>Born in the kitchens of Old Lucknow</h2>
+        <p>Saffron & Smoke began as a small family dhaba in Chowk, run by Chef Zafar Ahmad — the third generation of a line of royal court cooks who learned their craft from the kitchens of Nawab Wajid Ali Shah.</p>
+        <p>Today we've grown into a full-service restaurant but our foundation hasn't moved: every recipe is still handwritten, every spice is still hand-ground, and the dum pots are still sealed with flour dough the old way.</p>
+        <a href="#contact" class="btn-gold">Book a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY (CSS Grid auto-fill) ========== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-label">Ambience</div>
+      <h2>A glimpse inside</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-cell g-tall" style="background:#5d2f0a">🫕</div>
+      <div class="g-cell" style="background:#7b3f00">🍢</div>
+      <div class="g-cell" style="background:#a0522d">🪔</div>
+      <div class="g-cell g-wide" style="background:#4e342e">🎶</div>
+      <div class="g-cell" style="background:#bf360c">🥘</div>
+    </div>
+  </section>
+
+  <!-- ========== STATS BAR ========== -->
+  <div class="stats-bar">
+    <div class="container stats-inner">
+      <div class="stat"><strong>2000+</strong><span>Happy Guests / Month</span></div>
+      <div class="stat"><strong>45+</strong><span>Signature Dishes</span></div>
+      <div class="stat"><strong>4.9 ⭐</strong><span>Google Rating</span></div>
+      <div class="stat"><strong>7</strong><span>National Awards</span></div>
+    </div>
+  </div>
+
+  <!-- ========== CONTACT / RESERVATION ========== -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <div class="section-label">Visit Us</div>
+        <h2>Reserve your table</h2>
+        <p>Walk-ins welcome. For groups of 6+ please call ahead or use the form.</p>
+        <div class="contact-details">
+          <div class="detail-row">📍 42 Civil Lines, Lucknow — 226001</div>
+          <div class="detail-row">📞 +91 98765 43210</div>
+          <div class="detail-row">✉ hello@saffrononsmoke.in</div>
+          <div class="detail-row">🕐 Mon–Sun: 12:00 PM – 11:00 PM</div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <div class="contact-form">
+          <h3>Make a Reservation</h3>
+          <div class="field-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name" />
+          </div>
+          <div class="field-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="+91 00000 00000" />
+          </div>
+          <div class="field-row">
+            <div class="field-group">
+              <label for="date">Date</label>
+              <input type="date" id="date" />
+            </div>
+            <div class="field-group">
+              <label for="guests">Guests</label>
+              <select id="guests">
+                <option>1–2</option>
+                <option>3–4</option>
+                <option>5–6</option>
+                <option>7+</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-gold full-width" onclick="alert('Table reserved! We\'ll call to confirm.')">Confirm Reservation</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">🔥 Saffron<span>&Smoke</span></p>
+        <p>Awadhi dum cuisine, reimagined.</p>
+      </div>
+      <nav aria-label="Footer links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Reserve</a>
+      </nav>
+      <div>
+        <h4>Hours</h4>
+        <p>Mon – Sun<br>12:00 PM – 11:00 PM</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Saffron & Smoke. All rights reserved. | Built with 💛 as a DecodeLabs internship project.</p>
+  </footer>
+
+  <!-- ===== MINIMAL JS: Tab switching only ===== -->
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        document.querySelectorAll('.menu-grid').forEach(g => g.classList.add('hidden'));
+        document.getElementById(tab.dataset.tab).classList.remove('hidden');
+      });
+    });
+  </script>
+
+</body>
+</html>
